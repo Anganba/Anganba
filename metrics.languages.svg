@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="288.5391842015033" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="288.5391842015033" y="0" width="148.71437297855007" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="437.25355718005335" y="0" width="15.802877362922626" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="453.056434542976" y="0" width="3.916672142040081" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="456.97310668501603" y="0" width="1.2195615021972879" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="458.19266818721337" y="0" width="1.1215911876163422" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="459.31425937482965" y="0" width="0.3997209465661111" height="8" fill="#C1F12E"/>
-                    <rect mask="url(#languages-bar)" x="459.7139803213958" y="0" width="0.2860196786041767" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="288.89328388745486" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="288.89328388745486" y="0" width="148.4072490883309" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="437.30053297578576" y="0" width="15.770241370347401" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="453.0707743461332" y="0" width="3.908583457934545" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="456.9793578040677" y="0" width="1.2170428722530902" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="458.1964006763208" y="0" width="1.1192748852853904" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="459.3156755616062" y="0" width="0.39889544564341833" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="459.7145710072496" y="0" width="0.28542899275039696" height="8" fill="#3572A5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,8 +40,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>11.1 MB</div>
-                                <div>62.73%</div>
+                                <div>11.2 MB</div>
+                                <div>62.8%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,7 +53,7 @@
                             </div>
                             <small>
                                 <div>612 kB</div>
-                                <div>3.44%</div>
+                                <div>3.43%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -65,7 +65,7 @@
                             </div>
                             <small>
                                 <div>47.2 kB</div>
-                                <div>0.27%</div>
+                                <div>0.26%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -91,7 +91,7 @@
                             </div>
                             <small>
                                 <div>5.77 MB</div>
-                                <div>32.33%</div>
+                                <div>32.26%</div>
                             </small>
                         </div>
                         <div class="field language details">
